@@ -1,0 +1,29 @@
+.kotak {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+}
+
+.translate {
+  background-color: red;
+}
+
+.translate:hover {
+  transform: translate(100px);
+}
+
+.scale {
+  background-color: blue;
+}
+
+.scale:hover {
+  transform: scale(1.8);
+}
+
+.rotate {
+  background-color: green;
+}
+
+.rotate:hover {
+  transform: rotate(45deg);
+}

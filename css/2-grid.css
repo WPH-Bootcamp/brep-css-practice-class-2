@@ -1,0 +1,18 @@
+.merah {
+  background-color: red;
+}
+.biru {
+  background-color: blue;
+}
+.hijau {
+  background-color: green;
+}
+
+/* GRID CONTAINER */
+.container {
+  height: 100dvh;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 10px;
+}

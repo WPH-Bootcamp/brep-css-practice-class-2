@@ -1,0 +1,26 @@
+.kotak {
+  width: 100px;
+  height: 100px;
+}
+
+.merah {
+  background-color: red;
+}
+.biru {
+  background-color: blue;
+}
+.hijau {
+  background-color: green;
+}
+
+/* 1. FLEX CONTAINER */
+.container {
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
